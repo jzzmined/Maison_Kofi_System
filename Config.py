@@ -1,0 +1,29 @@
+# Color Scheme
+PRIMARY = "#A1887F"
+SECONDARY = "#4E342E"
+ACCENT = "#866246"
+BACKGROUND = "#EFE7DC"
+CARD_BG = "#F5EFE6"
+BUTTON_BROWN = "#6F4436"
+BUTTON_GREEN = "#3B5F44"
+BUTTON_RED = "#7A0001"
+PINK = "#854442"
+WHITE = "#FFFFFF"
+
+# Font Settings
+HEADER_FONT = ("Arial Rounded MT Bold", 14)
+TITLE_FONT = ("Poppins", 24, "bold")
+BUTTON_FONT = ("Poppins", 11, "bold")
+LABEL_FONT = ("Poppins", 10)
+SMALL_FONT = ("Poppins", 9)
+
+# Window Sizes
+MAIN_WINDOW_SIZE = "600x350"
+PRODUCT_WINDOW_SIZE = "1000x500"
+ORDER_WINDOW_SIZE = "950x600"
+REPORT_WINDOW_SIZE = "900x600"
+
+# Application Info
+APP_TITLE = "Coffee Shop System"
+APP_NAME = "Maison Kofi"
+VERSION = "2.0"
