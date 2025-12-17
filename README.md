@@ -1,4 +1,4 @@
-# ☕🍰 Maison Kofi Coffee Shop Management System
+# ☕🍰 Maison Kofi Shop Management System
 
 *"Life begins after coffee."*
 
@@ -418,11 +418,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **Lyka Jane L. Cabillan**
 - Role: UX/UI Design
-- GitHub: [@lykacabillan](https://github.com/lykacabillan)
 
 **Jasmine Z. Cadeliña**
 - Role: Back-End Development
-- GitHub: [@jasminecadelina](https://github.com/jasminecadelina)
 
 ### Course Information
 - **Course:** CS26/L - Software Fundamentals Developments (4381)
